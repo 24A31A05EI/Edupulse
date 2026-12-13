@@ -1,0 +1,6 @@
+id,name,email,department,academicYear,section,mentorId,previousAttendance,currentAttendance,previousMarks,currentMarks,previousAssignments,currentAssignments,previousEngagement,currentEngagement
+S-104,Rahul,rahul.s-104@college.edu,Computer Science,Year 2,A,M-01,92,68,82,61,95,60,8,4
+S-201,Kabir Nair,kabir.nair@college.edu,Computer Science,Year 2,A,M-01,90,70,84,64,92,65,8,4
+S-202,Sneha Kulkarni,sneha.k@college.edu,Electronics & Comm,Year 2,B,M-02,88,89,79,82,91,93,8,8
+S-203,Rohan Deshmukh,rohan.d@college.edu,Mechanical Eng,Year 3,A,M-03,86,69,77,61,85,62,7,4
+S-204,Meera Nair,meera.nair@college.edu,Information Tech,Year 1,A,M-04,91,88,,79,90,87,8,8

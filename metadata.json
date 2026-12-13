@@ -1,0 +1,6 @@
+{
+  "name": "EduPulse",
+  "description": "Intelligent Student Early Warning and Support System for proactive academic mentoring, early risk detection, and structured faculty intervention workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
